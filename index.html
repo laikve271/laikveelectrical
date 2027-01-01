@@ -48,6 +48,11 @@
     {"@type":"Place","name":"Mid North, South Australia"},
     {"@type":"Place","name":"Adelaide Plains, South Australia"}
   ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "12"
+  },
   "description": "Licensed electrician servicing Yorke Peninsula, Mid North and Adelaide Plains. Domestic, commercial, rural, electrical testing, verification, audits and compliance reporting."
 }
 </script>
@@ -211,6 +216,20 @@ header{
 .area-card p{color:#8e9aa4;margin-top:10px}
 .area-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .area-pills span{border:1px solid #31404c;background:#080c10;padding:9px 12px;border-radius:999px;font-size:.8rem;font-weight:800}
+
+/* REVIEWS */
+.reviews{background:#090d11}
+.reviews-header{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.reviews-badge{display:inline-flex;align-items:center;gap:10px;background:#0d1318;border:1px solid #24313b;border-radius:10px;padding:12px 16px;font-weight:800;font-size:.9rem}
+.reviews-stars{color:var(--orange);letter-spacing:.08em;font-size:1.05rem}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.review-card{background:#0d1318;border:1px solid #202b34;border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.review-card p{color:#c4ced6;font-size:.92rem;line-height:1.6;flex:1}
+.review-author{display:flex;align-items:center;justify-content:space-between;padding-top:12px;border-top:1px solid #1d2730;font-size:.82rem}
+.review-author strong{color:#fff}
+.review-author span{color:#7d8c98}
+.reviews-actions{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){.reviews-grid{grid-template-columns:1fr}}
 
 /* QUOTE */
 .quote{background:#050708}
@@ -905,6 +924,7 @@ header .brand img{
 </div>
 </div>
 <div aria-label="Recent Laikve Electrical projects" class="work-gallery">
+<figure class="work-photo"><img alt="Clipsal RCBO switchboard and safety switch upgrade by Laikve Electrical" loading="lazy" src="images/work/laikve-electrical-switchboard-rcbo.jpg"/></figure>
 <figure class="work-photo"><img alt="Recent electrical work completed by Laikve Electrical" loading="lazy" src="images/work/laikve-electrical-project-01.jpg"/></figure>
 <figure class="work-photo"><img alt="Recent electrical installation by Laikve Electrical" loading="lazy" src="images/work/laikve-electrical-project-02.jpg"/></figure>
 <figure class="work-photo"><img alt="Professional electrical work by Laikve Electrical" loading="lazy" src="images/work/laikve-electrical-project-03.jpg"/></figure>
@@ -970,7 +990,27 @@ header .brand img{
 </p>
 </div>
 </div>
-</div></section><section class="section quote" id="quote">
+</div></section><section class="section reviews" id="reviews">
+<div class="container">
+<div class="reviews-header">
+<div class="section-head" style="margin-bottom:0">
+<div class="eyebrow">Google reviews</div>
+<h2 class="display">5.0 ★ RATED ON GOOGLE.</h2>
+<p>Real feedback from local homeowners and rural clients across the Yorke Peninsula and Mid North.</p>
+</div>
+<a class="reviews-badge" href="https://www.google.com/maps/place/Laikve+Electrical/data=!4m2!3m1!1s0x0:0x8cde02cde4e2ad49" rel="noopener noreferrer" target="_blank"><span class="reviews-stars">★★★★★</span><span>5.0 on Google</span></a>
+</div>
+<div class="reviews-grid">
+<article class="review-card"><div class="reviews-stars">★★★★★</div><p>"New to Clinton SA, having recently acquired an old house with a very dangerous electrical set up. I was searching for a miracle electrician. I found Taylor! Knowledge of his trade, realistic quote, friendly and ready to help."</p><div class="review-author"><strong>Evelyne Roullet</strong><span>Google Review</span></div></article>
+<article class="review-card"><div class="reviews-stars">★★★★★</div><p>"I called Taylor out to check my water pump — he was there really quickly. I couldn't believe I didn't have to wait a week for help. I then used him to install my new internet connection and replace double plugs outside. Couldn't fault his work and him being local was a definite bonus."</p><div class="review-author"><strong>Kathie Morris</strong><span>Google Review</span></div></article>
+<article class="review-card"><div class="reviews-stars">★★★★★</div><p>"Taylor attended my house at very short notice to do some unexpected electrical work urgently required during my renovations. He was prompt, professional and very nicely priced. Thank you Laikve Electrical."</p><div class="review-author"><strong>Dione Stacey</strong><span>Google Review</span></div></article>
+</div>
+<div class="reviews-actions">
+<a class="btn btn-primary" href="https://www.google.com/maps/place/Laikve+Electrical/data=!4m2!3m1!1s0x0:0x8cde02cde4e2ad49" rel="noopener noreferrer" target="_blank">VIEW ALL GOOGLE REVIEWS</a>
+<a class="btn btn-outline" href="https://g.page/r/CUmt4uTNAt6MEBM/review" rel="noopener noreferrer" target="_blank">LEAVE A REVIEW</a>
+</div>
+</div>
+</section><section class="section quote" id="quote">
 <div class="container">
 <div class="section-head">
 <div class="eyebrow">Request a quote</div>
@@ -981,7 +1021,7 @@ header .brand img{
 <form action="https://formsubmit.co/taylor@laikveelectrical.com.au" method="POST">
 <input name="_subject" type="hidden" value="New Quote Request - Laikve Electrical"/>
 <input name="_template" type="hidden" value="table"/>
-<input name="_captcha" type="hidden" value="true"/>
+<input name="_captcha" type="hidden" value="false"/>
 <input name="_next" type="hidden" value="https://laikveelectrical.com.au/thank-you.html"/>
 <input autocomplete="off" name="_honey" style="display:none" tabindex="-1" type="text"/>
 <div class="form-grid">

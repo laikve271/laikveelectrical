@@ -1,3 +1,0 @@
-Privacy page rebuilt from current homepage header/footer shell
-Header/nav/footer consistency: YES
-QA: PASS
